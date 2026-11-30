@@ -32,20 +32,20 @@ button.tab.active{background:var(--green);color:white}
 </div>
 <section class="panel active" id="aciarias">
 <div class="toolbar"><h2>Aciarias</h2><div class="controls"><button onclick="zoom('aciarias',-0.2)">−</button><button onclick="zoom('aciarias',0.2)">+</button><button onclick="resetZoom('aciarias')">↺</button></div></div>
-<div class="viewer"><img class="mapimg" id="img-aciarias" src="aciarias.jpg" alt="Mapa do setor Aciarias"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
+<div class="viewer"><img class="mapimg" id="img-aciarias" src="./aciarias.jpg" alt="Mapa do setor Aciarias"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
 <section class="panel" id="fundicao">
 <div class="toolbar"><h2>Fundição e Gasômetro</h2><div class="controls"><button onclick="zoom('fundicao',-0.2)">−</button><button onclick="zoom('fundicao',0.2)">+</button><button onclick="resetZoom('fundicao')">↺</button></div></div>
-<div class="viewer"><img class="mapimg" id="img-fundicao" src="fundicao.jpg" alt="Mapa do setor Fundição e Gasômetro"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
+<div class="viewer"><img class="mapimg" id="img-fundicao" src="./fundicao.jpg" alt="Mapa do setor Fundição e Gasômetro"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
 <section class="panel" id="laminacoes">
 <div class="toolbar"><h2>Laminações e Unigal</h2><div class="controls"><button onclick="zoom('laminacoes',-0.2)">−</button><button onclick="zoom('laminacoes',0.2)">+</button><button onclick="resetZoom('laminacoes')">↺</button></div></div>
-<div class="viewer"><img class="mapimg" id="img-laminacoes" src="laminacoes.jpg" alt="Mapa do setor Laminações e Unigal"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
+<div class="viewer"><img class="mapimg" id="img-laminacoes" src="./laminacoes.jpg" alt="Mapa do setor Laminações e Unigal"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
 <section class="panel" id="patio">
 <div class="toolbar"><h2>Pátio Carvão</h2><div class="controls"><button onclick="zoom('patio',-0.2)">−</button><button onclick="zoom('patio',0.2)">+</button><button onclick="resetZoom('patio')">↺</button></div></div>
-<div class="viewer"><img class="mapimg" id="img-patio" src="patio.jpg" alt="Mapa do setor Pátio Carvão"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
+<div class="viewer"><img class="mapimg" id="img-patio" src="./patio.jpg" alt="Mapa do setor Pátio Carvão"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
 <section class="panel" id="sinter">
 <div class="toolbar"><h2>Sinter e Forno</h2><div class="controls"><button onclick="zoom('sinter',-0.2)">−</button><button onclick="zoom('sinter',0.2)">+</button><button onclick="resetZoom('sinter')">↺</button></div></div>
-<div class="viewer"><img class="mapimg" id="img-sinter" src="sinter.jpg" alt="Mapa do setor Sinter e Forno"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
-<section class="panel" id="completo"><div class="toolbar"><h2>Mapa Completo</h2><a class="pdfbtn" href="mapa_completo.pdf" target="_blank">Abrir PDF em nova aba</a></div><iframe class="pdfviewer" src="mapa_completo.pdf" title="Mapa completo"></iframe><div class="note">Caso o PDF não apareça no navegador, clique em “Abrir PDF em nova aba”.</div></section>
+<div class="viewer"><img class="mapimg" id="img-sinter" src="./sinter.jpg" alt="Mapa do setor Sinter e Forno"></div><div class="note">Dica: use o zoom para visualizar detalhes do mapa.</div></section>
+<section class="panel" id="completo"><div class="toolbar"><h2>Mapa Completo</h2><a class="pdfbtn" href="./mapa_completo.pdf" target="_blank" rel="noopener">Abrir PDF em nova aba</a></div><iframe class="pdfviewer" src="./mapa_completo.pdf" title="Mapa completo"></iframe><div class="note">Caso o PDF não apareça no navegador, clique em “Abrir PDF em nova aba”.</div></section>
 </main><script>
 let scales={aciarias:1,fundicao:1,laminacoes:1,patio:1,sinter:1};
 function show(id,btn){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));btn.classList.add('active')}
